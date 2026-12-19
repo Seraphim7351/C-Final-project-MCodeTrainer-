@@ -1,6 +1,6 @@
 # MCodeTrainer — Two-Button Morse Code Trainer & Translator
 ![Physical Prototype](Prototype-real.jpg)
-A Raspberry Pi Pico 2 W embedded C++ prototype that translates two-button Morse code input (`. ` and `-`) into readable English text over USB Serial, paired with synchronized multi-color LED feedback, PWM audio tones, and an adjustable speed dial.
+A Raspberry Pi Pico 2 W embedded C++ prototype that translates two-button Morse code input (`. ` and `-`) into readable English text over USB Serial, paired with synchronized multi-color LED feedback, PWM audio tones, and an adjustable speed dial. (yellow wires between +lanes are just to hold the boards together, the conection slot is loose)
 
 ---
 
